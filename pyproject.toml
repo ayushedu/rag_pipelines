@@ -1,0 +1,22 @@
+[project]
+name = "rag-pipelines"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ayushedu", email = "ayush.edu@live.in" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "feedparser>=6.0.14",
+    "requests>=2.34.2",
+    "trafilatura>=2.4.0",
+]
+
+[project.scripts]
+rag-pipelines = "rag_pipelines:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"

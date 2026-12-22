@@ -1,0 +1,1400 @@
+[
+  {
+    "title": "How to Do Great Work",
+    "url": "https://www.paulgraham.com/greatwork.html",
+    "date": "2023-01-01",
+    "filename": "paul_graham_corpus/essays/greatwork.txt"
+  },
+  {
+    "title": "Having Kids",
+    "url": "https://www.paulgraham.com/kids.html",
+    "date": "2020-02-01",
+    "filename": "paul_graham_corpus/essays/kids.txt"
+  },
+  {
+    "title": "How to Lose Time and Money",
+    "url": "https://www.paulgraham.com/selfindulgence.html",
+    "date": "1998-01-01",
+    "filename": "paul_graham_corpus/essays/selfindulgence.txt"
+  },
+  {
+    "title": "Making Startups Powerful",
+    "url": "https://www.paulgraham.com/powerful.html",
+    "date": "2026-01-01",
+    "filename": "paul_graham_corpus/essays/powerful.txt"
+  },
+  {
+    "title": "How Universities Should Prepare Founders",
+    "url": "https://www.paulgraham.com/prepare.html",
+    "date": "2026-01-01",
+    "filename": "paul_graham_corpus/essays/prepare.txt"
+  },
+  {
+    "title": "How to Earn a Billion Dollars",
+    "url": "https://www.paulgraham.com/earn.html",
+    "date": "2005-01-01",
+    "filename": "paul_graham_corpus/essays/earn.txt"
+  },
+  {
+    "title": "How to Convert Between Wealth and Income Tax",
+    "url": "https://www.paulgraham.com/winc.html",
+    "date": "2026-01-01",
+    "filename": "paul_graham_corpus/essays/winc.txt"
+  },
+  {
+    "title": "The Brand Age",
+    "url": "https://www.paulgraham.com/brandage.html",
+    "date": "2025-01-01",
+    "filename": "paul_graham_corpus/essays/brandage.txt"
+  },
+  {
+    "title": "The Shape of the Essay Field",
+    "url": "https://www.paulgraham.com/field.html",
+    "date": "2025-01-01",
+    "filename": "paul_graham_corpus/essays/field.txt"
+  },
+  {
+    "title": "Good Writing",
+    "url": "https://www.paulgraham.com/goodwriting.html",
+    "date": "2025-01-01",
+    "filename": "paul_graham_corpus/essays/goodwriting.txt"
+  },
+  {
+    "title": "What to Do",
+    "url": "https://www.paulgraham.com/do.html",
+    "date": "2025-01-01",
+    "filename": "paul_graham_corpus/essays/do.txt"
+  },
+  {
+    "title": "The Origins of Wokeness",
+    "url": "https://www.paulgraham.com/woke.html",
+    "date": "2020-03-18",
+    "filename": "paul_graham_corpus/essays/woke.txt"
+  },
+  {
+    "title": "Writes and Write-Nots",
+    "url": "https://www.paulgraham.com/writes.html",
+    "date": "2024-01-01",
+    "filename": "paul_graham_corpus/essays/writes.txt"
+  },
+  {
+    "title": "When To Do What You Love",
+    "url": "https://www.paulgraham.com/when.html",
+    "date": "2024-01-01",
+    "filename": "paul_graham_corpus/essays/when.txt"
+  },
+  {
+    "title": "Founder Mode",
+    "url": "https://www.paulgraham.com/foundermode.html",
+    "date": "2000-01-01",
+    "filename": "paul_graham_corpus/essays/foundermode.txt"
+  },
+  {
+    "title": "The Right Kind of Stubborn",
+    "url": "https://www.paulgraham.com/persistence.html",
+    "date": "2024-01-01",
+    "filename": "paul_graham_corpus/essays/persistence.txt"
+  },
+  {
+    "title": "The Reddits",
+    "url": "https://www.paulgraham.com/reddits.html",
+    "date": "2015-01-01",
+    "filename": "paul_graham_corpus/essays/reddits.txt"
+  },
+  {
+    "title": "How to Start Google",
+    "url": "https://www.paulgraham.com/google.html",
+    "date": "1997-01-01",
+    "filename": "paul_graham_corpus/essays/google.txt"
+  },
+  {
+    "title": "The Best Essay",
+    "url": "https://www.paulgraham.com/best.html",
+    "date": "2024-01-01",
+    "filename": "paul_graham_corpus/essays/best.txt"
+  },
+  {
+    "title": "Superlinear Returns",
+    "url": "https://www.paulgraham.com/superlinear.html",
+    "date": "2023-01-01",
+    "filename": "paul_graham_corpus/essays/superlinear.txt"
+  },
+  {
+    "title": "How to Get New Ideas",
+    "url": "https://www.paulgraham.com/getideas.html",
+    "date": "2023-01-01",
+    "filename": "paul_graham_corpus/essays/getideas.txt"
+  },
+  {
+    "title": "The Need to Read",
+    "url": "https://www.paulgraham.com/read.html",
+    "date": "2022-01-01",
+    "filename": "paul_graham_corpus/essays/read.txt"
+  },
+  {
+    "title": "What You (Want to)* Want",
+    "url": "https://www.paulgraham.com/want.html",
+    "date": "2022-11-28",
+    "filename": "paul_graham_corpus/essays/want.txt"
+  },
+  {
+    "title": "Alien Truth",
+    "url": "https://www.paulgraham.com/alien.html",
+    "date": "2022-01-01",
+    "filename": "paul_graham_corpus/essays/alien.txt"
+  },
+  {
+    "title": "What I've Learned from Users",
+    "url": "https://www.paulgraham.com/users.html",
+    "date": "2012-01-01",
+    "filename": "paul_graham_corpus/essays/users.txt"
+  },
+  {
+    "title": "Heresy",
+    "url": "https://www.paulgraham.com/heresy.html",
+    "date": "2022-03-18",
+    "filename": "paul_graham_corpus/essays/heresy.txt"
+  },
+  {
+    "title": "Putting Ideas into Words",
+    "url": "https://www.paulgraham.com/words.html",
+    "date": "2022-01-01",
+    "filename": "paul_graham_corpus/essays/words.txt"
+  },
+  {
+    "title": "Is There Such a Thing as Good Taste?",
+    "url": "https://www.paulgraham.com/goodtaste.html",
+    "date": "2021-01-01",
+    "filename": "paul_graham_corpus/essays/goodtaste.txt"
+  },
+  {
+    "title": "Beyond Smart",
+    "url": "https://www.paulgraham.com/smart.html",
+    "date": "2021-01-01",
+    "filename": "paul_graham_corpus/essays/smart.txt"
+  },
+  {
+    "title": "Weird Languages",
+    "url": "https://www.paulgraham.com/weird.html",
+    "date": "2021-01-01",
+    "filename": "paul_graham_corpus/essays/weird.txt"
+  },
+  {
+    "title": "How to Work Hard",
+    "url": "https://www.paulgraham.com/hwh.html",
+    "date": "2021-01-01",
+    "filename": "paul_graham_corpus/essays/hwh.txt"
+  },
+  {
+    "title": "A Project of One's Own",
+    "url": "https://www.paulgraham.com/own.html",
+    "date": "2021-01-01",
+    "filename": "paul_graham_corpus/essays/own.txt"
+  },
+  {
+    "title": "Fierce Nerds",
+    "url": "https://www.paulgraham.com/fn.html",
+    "date": "2021-01-01",
+    "filename": "paul_graham_corpus/essays/fn.txt"
+  },
+  {
+    "title": "Crazy New Ideas",
+    "url": "https://www.paulgraham.com/newideas.html",
+    "date": "2021-01-01",
+    "filename": "paul_graham_corpus/essays/newideas.txt"
+  },
+  {
+    "title": "An NFT That Saves Lives",
+    "url": "https://www.paulgraham.com/nft.html",
+    "date": "2000-01-01",
+    "filename": "paul_graham_corpus/essays/nft.txt"
+  },
+  {
+    "title": "The Real Reason to End the Death Penalty",
+    "url": "https://www.paulgraham.com/real.html",
+    "date": "2009-09-07",
+    "filename": "paul_graham_corpus/essays/real.txt"
+  },
+  {
+    "title": "How People Get Rich Now",
+    "url": "https://www.paulgraham.com/richnow.html",
+    "date": "2008-01-01",
+    "filename": "paul_graham_corpus/essays/richnow.txt"
+  },
+  {
+    "title": "Write Simply",
+    "url": "https://www.paulgraham.com/simply.html",
+    "date": "2021-01-01",
+    "filename": "paul_graham_corpus/essays/simply.txt"
+  },
+  {
+    "title": "Donate Unrestricted",
+    "url": "https://www.paulgraham.com/donate.html",
+    "date": "2021-01-01",
+    "filename": "paul_graham_corpus/essays/donate.txt"
+  },
+  {
+    "title": "What I Worked On",
+    "url": "https://www.paulgraham.com/worked.html",
+    "date": "2014-01-15",
+    "filename": "paul_graham_corpus/essays/worked.txt"
+  },
+  {
+    "title": "Earnestness",
+    "url": "https://www.paulgraham.com/earnest.html",
+    "date": "2020-01-01",
+    "filename": "paul_graham_corpus/essays/earnest.txt"
+  },
+  {
+    "title": "Billionaires Build",
+    "url": "https://www.paulgraham.com/ace.html",
+    "date": "2020-01-01",
+    "filename": "paul_graham_corpus/essays/ace.txt"
+  },
+  {
+    "title": "The Airbnbs",
+    "url": "https://www.paulgraham.com/airbnbs.html",
+    "date": "2008-01-01",
+    "filename": "paul_graham_corpus/essays/airbnbs.txt"
+  },
+  {
+    "title": "How to Think for Yourself",
+    "url": "https://www.paulgraham.com/think.html",
+    "date": "2020-01-01",
+    "filename": "paul_graham_corpus/essays/think.txt"
+  },
+  {
+    "title": "Early Work",
+    "url": "https://www.paulgraham.com/early.html",
+    "date": "2020-01-01",
+    "filename": "paul_graham_corpus/essays/early.txt"
+  },
+  {
+    "title": "Modeling a Wealth Tax",
+    "url": "https://www.paulgraham.com/wtax.html",
+    "date": "2020-01-01",
+    "filename": "paul_graham_corpus/essays/wtax.txt"
+  },
+  {
+    "title": "The Four Quadrants of Conformism",
+    "url": "https://www.paulgraham.com/conformism.html",
+    "date": "2000-01-01",
+    "filename": "paul_graham_corpus/essays/conformism.txt"
+  },
+  {
+    "title": "Orthodox Privilege",
+    "url": "https://www.paulgraham.com/orth.html",
+    "date": "2020-01-01",
+    "filename": "paul_graham_corpus/essays/orth.txt"
+  },
+  {
+    "title": "Coronavirus and Credibility",
+    "url": "https://www.paulgraham.com/cred.html",
+    "date": "2020-01-01",
+    "filename": "paul_graham_corpus/essays/cred.txt"
+  },
+  {
+    "title": "How to Write Usefully",
+    "url": "https://www.paulgraham.com/useful.html",
+    "date": "2020-01-01",
+    "filename": "paul_graham_corpus/essays/useful.txt"
+  },
+  {
+    "title": "Being a Noob",
+    "url": "https://www.paulgraham.com/noob.html",
+    "date": "2020-04-18",
+    "filename": "paul_graham_corpus/essays/noob.txt"
+  },
+  {
+    "title": "Haters",
+    "url": "https://www.paulgraham.com/fh.html",
+    "date": "2020-01-01",
+    "filename": "paul_graham_corpus/essays/fh.txt"
+  },
+  {
+    "title": "The Two Kinds of Moderate",
+    "url": "https://www.paulgraham.com/mod.html",
+    "date": "2019-01-01",
+    "filename": "paul_graham_corpus/essays/mod.txt"
+  },
+  {
+    "title": "Fashionable Problems",
+    "url": "https://www.paulgraham.com/fp.html",
+    "date": "2020-01-01",
+    "filename": "paul_graham_corpus/essays/fp.txt"
+  },
+  {
+    "title": "The Lesson to Unlearn",
+    "url": "https://www.paulgraham.com/lesson.html",
+    "date": "2020-09-25",
+    "filename": "paul_graham_corpus/essays/lesson.txt"
+  },
+  {
+    "title": "Novelty and Heresy",
+    "url": "https://www.paulgraham.com/nov.html",
+    "date": "2019-01-01",
+    "filename": "paul_graham_corpus/essays/nov.txt"
+  },
+  {
+    "title": "The Bus Ticket Theory of Genius",
+    "url": "https://www.paulgraham.com/genius.html",
+    "date": "2019-01-01",
+    "filename": "paul_graham_corpus/essays/genius.txt"
+  },
+  {
+    "title": "General and Surprising",
+    "url": "https://www.paulgraham.com/sun.html",
+    "date": "2017-01-01",
+    "filename": "paul_graham_corpus/essays/sun.txt"
+  },
+  {
+    "title": "Charisma / Power",
+    "url": "https://www.paulgraham.com/pow.html",
+    "date": "2017-01-01",
+    "filename": "paul_graham_corpus/essays/pow.txt"
+  },
+  {
+    "title": "The Risk of Discovery",
+    "url": "https://www.paulgraham.com/disc.html",
+    "date": "2017-01-01",
+    "filename": "paul_graham_corpus/essays/disc.txt"
+  },
+  {
+    "title": "How to Make Pittsburgh a Startup Hub",
+    "url": "https://www.paulgraham.com/pgh.html",
+    "date": "2016-03-16",
+    "filename": "paul_graham_corpus/essays/pgh.txt"
+  },
+  {
+    "title": "Life is Short",
+    "url": "https://www.paulgraham.com/vb.html",
+    "date": "2016-01-01",
+    "filename": "paul_graham_corpus/essays/vb.txt"
+  },
+  {
+    "title": "Economic Inequality",
+    "url": "https://www.paulgraham.com/ineq.html",
+    "date": "2015-04-28",
+    "filename": "paul_graham_corpus/essays/ineq.txt"
+  },
+  {
+    "title": "The Refragmentation",
+    "url": "https://www.paulgraham.com/re.html",
+    "date": "2014-09-01",
+    "filename": "paul_graham_corpus/essays/re.txt"
+  },
+  {
+    "title": "Jessica Livingston",
+    "url": "https://www.paulgraham.com/jessica.html",
+    "date": "2015-01-01",
+    "filename": "paul_graham_corpus/essays/jessica.txt"
+  },
+  {
+    "title": "A Way to Detect Bias",
+    "url": "https://www.paulgraham.com/bias.html",
+    "date": "2020-09-10",
+    "filename": "paul_graham_corpus/essays/bias.txt"
+  },
+  {
+    "title": "Write Like You Talk",
+    "url": "https://www.paulgraham.com/talk.html",
+    "date": "2020-01-01",
+    "filename": "paul_graham_corpus/essays/talk.txt"
+  },
+  {
+    "title": "Default Alive or Default Dead?",
+    "url": "https://www.paulgraham.com/aord.html",
+    "date": "2015-01-01",
+    "filename": "paul_graham_corpus/essays/aord.txt"
+  },
+  {
+    "title": "Why It's Safe for Founders to Be Nice",
+    "url": "https://www.paulgraham.com/safe.html",
+    "date": "2015-01-01",
+    "filename": "paul_graham_corpus/essays/safe.txt"
+  },
+  {
+    "title": "Change Your Name",
+    "url": "https://www.paulgraham.com/name.html",
+    "date": "2015-01-01",
+    "filename": "paul_graham_corpus/essays/name.txt"
+  },
+  {
+    "title": "What Microsoft Is this the Altair Basic of?",
+    "url": "https://www.paulgraham.com/altair.html",
+    "date": "2015-01-01",
+    "filename": "paul_graham_corpus/essays/altair.txt"
+  },
+  {
+    "title": "The Ronco Principle",
+    "url": "https://www.paulgraham.com/ronco.html",
+    "date": "2015-01-01",
+    "filename": "paul_graham_corpus/essays/ronco.txt"
+  },
+  {
+    "title": "What Doesn't Seem Like Work?",
+    "url": "https://www.paulgraham.com/work.html",
+    "date": "2020-09-01",
+    "filename": "paul_graham_corpus/essays/work.txt"
+  },
+  {
+    "title": "Don't Talk to Corp Dev",
+    "url": "https://www.paulgraham.com/corpdev.html",
+    "date": "2015-01-01",
+    "filename": "paul_graham_corpus/essays/corpdev.txt"
+  },
+  {
+    "title": "Let the Other 95% of Great Programmers In",
+    "url": "https://www.paulgraham.com/95.html",
+    "date": "2014-01-01",
+    "filename": "paul_graham_corpus/essays/95.txt"
+  },
+  {
+    "title": "How to Be an Expert in a Changing World",
+    "url": "https://www.paulgraham.com/ecw.html",
+    "date": "2020-01-01",
+    "filename": "paul_graham_corpus/essays/ecw.txt"
+  },
+  {
+    "title": "How You Know",
+    "url": "https://www.paulgraham.com/know.html",
+    "date": "2014-01-01",
+    "filename": "paul_graham_corpus/essays/know.txt"
+  },
+  {
+    "title": "The Fatal Pinch",
+    "url": "https://www.paulgraham.com/pinch.html",
+    "date": "2014-01-01",
+    "filename": "paul_graham_corpus/essays/pinch.txt"
+  },
+  {
+    "title": "Mean People Fail",
+    "url": "https://www.paulgraham.com/mean.html",
+    "date": "2014-01-01",
+    "filename": "paul_graham_corpus/essays/mean.txt"
+  },
+  {
+    "title": "Before the Startup",
+    "url": "https://www.paulgraham.com/before.html",
+    "date": "2014-01-01",
+    "filename": "paul_graham_corpus/essays/before.txt"
+  },
+  {
+    "title": "How to Raise Money",
+    "url": "https://www.paulgraham.com/fr.html",
+    "date": "2014-03-01",
+    "filename": "paul_graham_corpus/essays/fr.txt"
+  },
+  {
+    "title": "Investor Herd Dynamics",
+    "url": "https://www.paulgraham.com/herd.html",
+    "date": "2013-08-26",
+    "filename": "paul_graham_corpus/essays/herd.txt"
+  },
+  {
+    "title": "How to Convince Investors",
+    "url": "https://www.paulgraham.com/convince.html",
+    "date": "2013-01-01",
+    "filename": "paul_graham_corpus/essays/convince.txt"
+  },
+  {
+    "title": "Do Things that Don't Scale",
+    "url": "https://www.paulgraham.com/ds.html",
+    "date": "2013-07-25",
+    "filename": "paul_graham_corpus/essays/ds.txt"
+  },
+  {
+    "title": "Startup Investing Trends",
+    "url": "https://www.paulgraham.com/invtrend.html",
+    "date": "2013-01-01",
+    "filename": "paul_graham_corpus/essays/invtrend.txt"
+  },
+  {
+    "title": "How to Get Startup Ideas",
+    "url": "https://www.paulgraham.com/startupideas.html",
+    "date": "1995-01-01",
+    "filename": "paul_graham_corpus/essays/startupideas.txt"
+  },
+  {
+    "title": "The Hardware Renaissance",
+    "url": "https://www.paulgraham.com/hw.html",
+    "date": "2012-05-11",
+    "filename": "paul_graham_corpus/essays/hw.txt"
+  },
+  {
+    "title": "Startup = Growth",
+    "url": "https://www.paulgraham.com/growth.html",
+    "date": "2012-01-01",
+    "filename": "paul_graham_corpus/essays/growth.txt"
+  },
+  {
+    "title": "Black Swan Farming",
+    "url": "https://www.paulgraham.com/swan.html",
+    "date": "2010-01-01",
+    "filename": "paul_graham_corpus/essays/swan.txt"
+  },
+  {
+    "title": "The Top of My Todo List",
+    "url": "https://www.paulgraham.com/todo.html",
+    "date": "2012-01-01",
+    "filename": "paul_graham_corpus/essays/todo.txt"
+  },
+  {
+    "title": "Writing and Speaking",
+    "url": "https://www.paulgraham.com/speak.html",
+    "date": "2012-01-01",
+    "filename": "paul_graham_corpus/essays/speak.txt"
+  },
+  {
+    "title": "How Y Combinator Started",
+    "url": "https://www.paulgraham.com/ycstart.html",
+    "date": "2005-03-11",
+    "filename": "paul_graham_corpus/essays/ycstart.txt"
+  },
+  {
+    "title": "Defining Property",
+    "url": "https://www.paulgraham.com/property.html",
+    "date": "2012-01-01",
+    "filename": "paul_graham_corpus/essays/property.txt"
+  },
+  {
+    "title": "Frighteningly Ambitious Startup Ideas",
+    "url": "https://www.paulgraham.com/ambitious.html",
+    "date": "2002-01-01",
+    "filename": "paul_graham_corpus/essays/ambitious.txt"
+  },
+  {
+    "title": "A Word to the Resourceful",
+    "url": "https://www.paulgraham.com/word.html",
+    "date": "2012-01-01",
+    "filename": "paul_graham_corpus/essays/word.txt"
+  },
+  {
+    "title": "Schlep Blindness",
+    "url": "https://www.paulgraham.com/schlep.html",
+    "date": "1995-01-01",
+    "filename": "paul_graham_corpus/essays/schlep.txt"
+  },
+  {
+    "title": "Snapshot: Viaweb, June 1998",
+    "url": "https://www.paulgraham.com/vw.html",
+    "date": "1998-01-01",
+    "filename": "paul_graham_corpus/essays/vw.txt"
+  },
+  {
+    "title": "Why Startup Hubs Work",
+    "url": "https://www.paulgraham.com/hubs.html",
+    "date": "2004-01-01",
+    "filename": "paul_graham_corpus/essays/hubs.txt"
+  },
+  {
+    "title": "The Patent Pledge",
+    "url": "https://www.paulgraham.com/patentpledge.html",
+    "date": "2011-04-27",
+    "filename": "paul_graham_corpus/essays/patentpledge.txt"
+  },
+  {
+    "title": "Subject: Airbnb",
+    "url": "https://www.paulgraham.com/airbnb.html",
+    "date": "2011-03-01",
+    "filename": "paul_graham_corpus/essays/airbnb.txt"
+  },
+  {
+    "title": "Founder Control",
+    "url": "https://www.paulgraham.com/control.html",
+    "date": "2010-01-01",
+    "filename": "paul_graham_corpus/essays/control.txt"
+  },
+  {
+    "title": "Tablets",
+    "url": "https://www.paulgraham.com/tablets.html",
+    "date": "2010-01-01",
+    "filename": "paul_graham_corpus/essays/tablets.txt"
+  },
+  {
+    "title": "What We Look for in Founders",
+    "url": "https://www.paulgraham.com/founders.html",
+    "date": "2010-01-01",
+    "filename": "paul_graham_corpus/essays/founders.txt"
+  },
+  {
+    "title": "The New Funding Landscape",
+    "url": "https://www.paulgraham.com/superangels.html",
+    "date": "2010-01-01",
+    "filename": "paul_graham_corpus/essays/superangels.txt"
+  },
+  {
+    "title": "Where to See Silicon Valley",
+    "url": "https://www.paulgraham.com/seesv.html",
+    "date": "2010-01-01",
+    "filename": "paul_graham_corpus/essays/seesv.txt"
+  },
+  {
+    "title": "High Resolution Fundraising",
+    "url": "https://www.paulgraham.com/hiresfund.html",
+    "date": "2010-01-01",
+    "filename": "paul_graham_corpus/essays/hiresfund.txt"
+  },
+  {
+    "title": "What Happened to Yahoo",
+    "url": "https://www.paulgraham.com/yahoo.html",
+    "date": "1998-01-01",
+    "filename": "paul_graham_corpus/essays/yahoo.txt"
+  },
+  {
+    "title": "The Future of Startup Funding",
+    "url": "https://www.paulgraham.com/future.html",
+    "date": "2010-01-01",
+    "filename": "paul_graham_corpus/essays/future.txt"
+  },
+  {
+    "title": "The Acceleration of Addictiveness",
+    "url": "https://www.paulgraham.com/addiction.html",
+    "date": "2010-01-01",
+    "filename": "paul_graham_corpus/essays/addiction.txt"
+  },
+  {
+    "title": "The Top Idea in Your Mind",
+    "url": "https://www.paulgraham.com/top.html",
+    "date": "2010-01-01",
+    "filename": "paul_graham_corpus/essays/top.txt"
+  },
+  {
+    "title": "Organic Startup Ideas",
+    "url": "https://www.paulgraham.com/organic.html",
+    "date": "2004-01-01",
+    "filename": "paul_graham_corpus/essays/organic.txt"
+  },
+  {
+    "title": "Apple's Mistake",
+    "url": "https://www.paulgraham.com/apple.html",
+    "date": "1995-01-01",
+    "filename": "paul_graham_corpus/essays/apple.txt"
+  },
+  {
+    "title": "What Startups Are Really Like",
+    "url": "https://www.paulgraham.com/really.html",
+    "date": "2009-11-08",
+    "filename": "paul_graham_corpus/essays/really.txt"
+  },
+  {
+    "title": "Persuade xor Discover",
+    "url": "https://www.paulgraham.com/discover.html",
+    "date": "2009-01-01",
+    "filename": "paul_graham_corpus/essays/discover.txt"
+  },
+  {
+    "title": "Post-Medium Publishing",
+    "url": "https://www.paulgraham.com/publishing.html",
+    "date": "2009-01-01",
+    "filename": "paul_graham_corpus/essays/publishing.txt"
+  },
+  {
+    "title": "The List of N Things",
+    "url": "https://www.paulgraham.com/nthings.html",
+    "date": "2009-09-01",
+    "filename": "paul_graham_corpus/essays/nthings.txt"
+  },
+  {
+    "title": "The Anatomy of Determination",
+    "url": "https://www.paulgraham.com/determination.html",
+    "date": "2009-09-01",
+    "filename": "paul_graham_corpus/essays/determination.txt"
+  },
+  {
+    "title": "What Kate Saw in Silicon Valley",
+    "url": "https://www.paulgraham.com/kate.html",
+    "date": "2009-01-01",
+    "filename": "paul_graham_corpus/essays/kate.txt"
+  },
+  {
+    "title": "The Trouble with the Segway",
+    "url": "https://www.paulgraham.com/segway.html",
+    "date": "2009-01-01",
+    "filename": "paul_graham_corpus/essays/segway.txt"
+  },
+  {
+    "title": "Ramen Profitable",
+    "url": "https://www.paulgraham.com/ramenprofitable.html",
+    "date": "2006-04-30",
+    "filename": "paul_graham_corpus/essays/ramenprofitable.txt"
+  },
+  {
+    "title": "Maker's Schedule, Manager's Schedule",
+    "url": "https://www.paulgraham.com/makersschedule.html",
+    "date": "2014-02-07",
+    "filename": "paul_graham_corpus/essays/makersschedule.txt"
+  },
+  {
+    "title": "A Local Revolution?",
+    "url": "https://www.paulgraham.com/revolution.html",
+    "date": "2009-01-01",
+    "filename": "paul_graham_corpus/essays/revolution.txt"
+  },
+  {
+    "title": "Why Twitter is a Big Deal",
+    "url": "https://www.paulgraham.com/twitter.html",
+    "date": "2009-04-03",
+    "filename": "paul_graham_corpus/essays/twitter.txt"
+  },
+  {
+    "title": "The Founder Visa",
+    "url": "https://www.paulgraham.com/foundervisa.html",
+    "date": "2006-11-15",
+    "filename": "paul_graham_corpus/essays/foundervisa.txt"
+  },
+  {
+    "title": "Five Founders",
+    "url": "https://www.paulgraham.com/5founders.html",
+    "date": "2009-01-01",
+    "filename": "paul_graham_corpus/essays/5founders.txt"
+  },
+  {
+    "title": "Relentlessly Resourceful",
+    "url": "https://www.paulgraham.com/relres.html",
+    "date": "2009-01-01",
+    "filename": "paul_graham_corpus/essays/relres.txt"
+  },
+  {
+    "title": "How to Be an Angel Investor",
+    "url": "https://www.paulgraham.com/angelinvesting.html",
+    "date": "1998-01-01",
+    "filename": "paul_graham_corpus/essays/angelinvesting.txt"
+  },
+  {
+    "title": "Why TV Lost",
+    "url": "https://www.paulgraham.com/convergence.html",
+    "date": "2015-03-20",
+    "filename": "paul_graham_corpus/essays/convergence.txt"
+  },
+  {
+    "title": "Can You Buy a Silicon Valley? Maybe.",
+    "url": "https://www.paulgraham.com/maybe.html",
+    "date": "2009-01-01",
+    "filename": "paul_graham_corpus/essays/maybe.txt"
+  },
+  {
+    "title": "What I've Learned from Hacker News",
+    "url": "https://www.paulgraham.com/hackernews.html",
+    "date": "2007-01-01",
+    "filename": "paul_graham_corpus/essays/hackernews.txt"
+  },
+  {
+    "title": "Startups in 13 Sentences",
+    "url": "https://www.paulgraham.com/13sentences.html",
+    "date": "2009-05-13",
+    "filename": "paul_graham_corpus/essays/13sentences.txt"
+  },
+  {
+    "title": "Keep Your Identity Small",
+    "url": "https://www.paulgraham.com/identity.html",
+    "date": "2006-04-18",
+    "filename": "paul_graham_corpus/essays/identity.txt"
+  },
+  {
+    "title": "After Credentials",
+    "url": "https://www.paulgraham.com/credentials.html",
+    "date": "2008-01-01",
+    "filename": "paul_graham_corpus/essays/credentials.txt"
+  },
+  {
+    "title": "Could VC be a Casualty of the Recession?",
+    "url": "https://www.paulgraham.com/divergence.html",
+    "date": "2008-12-07",
+    "filename": "paul_graham_corpus/essays/divergence.txt"
+  },
+  {
+    "title": "The High-Res Society",
+    "url": "https://www.paulgraham.com/highres.html",
+    "date": "2006-01-01",
+    "filename": "paul_graham_corpus/essays/highres.txt"
+  },
+  {
+    "title": "The Other Half of \"Artists Ship\"",
+    "url": "https://www.paulgraham.com/artistsship.html",
+    "date": "2008-01-01",
+    "filename": "paul_graham_corpus/essays/artistsship.txt"
+  },
+  {
+    "title": "Why to Start a Startup in a Bad Economy",
+    "url": "https://www.paulgraham.com/badeconomy.html",
+    "date": "2008-10-01",
+    "filename": "paul_graham_corpus/essays/badeconomy.txt"
+  },
+  {
+    "title": "A Fundraising Survival Guide",
+    "url": "https://www.paulgraham.com/fundraising.html",
+    "date": "2008-08-01",
+    "filename": "paul_graham_corpus/essays/fundraising.txt"
+  },
+  {
+    "title": "The Pooled-Risk Company Management Company",
+    "url": "https://www.paulgraham.com/prcmc.html",
+    "date": "2006-11-08",
+    "filename": "paul_graham_corpus/essays/prcmc.txt"
+  },
+  {
+    "title": "Cities and Ambition",
+    "url": "https://www.paulgraham.com/cities.html",
+    "date": "2007-01-01",
+    "filename": "paul_graham_corpus/essays/cities.txt"
+  },
+  {
+    "title": "Disconnecting Distraction",
+    "url": "https://www.paulgraham.com/distraction.html",
+    "date": "2008-05-20",
+    "filename": "paul_graham_corpus/essays/distraction.txt"
+  },
+  {
+    "title": "Lies We Tell Kids",
+    "url": "https://www.paulgraham.com/lies.html",
+    "date": "2008-07-01",
+    "filename": "paul_graham_corpus/essays/lies.txt"
+  },
+  {
+    "title": "Be Good",
+    "url": "https://www.paulgraham.com/good.html",
+    "date": "2008-08-01",
+    "filename": "paul_graham_corpus/essays/good.txt"
+  },
+  {
+    "title": "Why There Aren't More Googles",
+    "url": "https://www.paulgraham.com/googles.html",
+    "date": "2008-04-01",
+    "filename": "paul_graham_corpus/essays/googles.txt"
+  },
+  {
+    "title": "Some Heroes",
+    "url": "https://www.paulgraham.com/heroes.html",
+    "date": "2008-01-01",
+    "filename": "paul_graham_corpus/essays/heroes.txt"
+  },
+  {
+    "title": "How to Disagree",
+    "url": "https://www.paulgraham.com/disagree.html",
+    "date": "2008-08-07",
+    "filename": "paul_graham_corpus/essays/disagree.txt"
+  },
+  {
+    "title": "You Weren't Meant to Have a Boss",
+    "url": "https://www.paulgraham.com/boss.html",
+    "date": "2008-08-01",
+    "filename": "paul_graham_corpus/essays/boss.txt"
+  },
+  {
+    "title": "A New Venture Animal",
+    "url": "https://www.paulgraham.com/ycombinator.html",
+    "date": "2008-01-01",
+    "filename": "paul_graham_corpus/essays/ycombinator.txt"
+  },
+  {
+    "title": "Trolls",
+    "url": "https://www.paulgraham.com/trolls.html",
+    "date": "2008-08-01",
+    "filename": "paul_graham_corpus/essays/trolls.txt"
+  },
+  {
+    "title": "Six Principles for Making New Things",
+    "url": "https://www.paulgraham.com/newthings.html",
+    "date": "1995-01-01",
+    "filename": "paul_graham_corpus/essays/newthings.txt"
+  },
+  {
+    "title": "Why to Move to a Startup Hub",
+    "url": "https://www.paulgraham.com/startuphubs.html",
+    "date": "2007-01-01",
+    "filename": "paul_graham_corpus/essays/startuphubs.txt"
+  },
+  {
+    "title": "The Future of Web Startups",
+    "url": "https://www.paulgraham.com/webstartups.html",
+    "date": "2007-01-01",
+    "filename": "paul_graham_corpus/essays/webstartups.txt"
+  },
+  {
+    "title": "How to Do Philosophy",
+    "url": "https://www.paulgraham.com/philosophy.html",
+    "date": "2008-08-01",
+    "filename": "paul_graham_corpus/essays/philosophy.txt"
+  },
+  {
+    "title": "News from the Front",
+    "url": "https://www.paulgraham.com/colleges.html",
+    "date": "2000-01-01",
+    "filename": "paul_graham_corpus/essays/colleges.txt"
+  },
+  {
+    "title": "How Not to Die",
+    "url": "https://www.paulgraham.com/die.html",
+    "date": "2007-01-01",
+    "filename": "paul_graham_corpus/essays/die.txt"
+  },
+  {
+    "title": "Holding a Program in One's Head",
+    "url": "https://www.paulgraham.com/head.html",
+    "date": "2007-01-01",
+    "filename": "paul_graham_corpus/essays/head.txt"
+  },
+  {
+    "title": "Stuff",
+    "url": "https://www.paulgraham.com/stuff.html",
+    "date": "2007-08-01",
+    "filename": "paul_graham_corpus/essays/stuff.txt"
+  },
+  {
+    "title": "The Equity Equation",
+    "url": "https://www.paulgraham.com/equity.html",
+    "date": "2007-01-01",
+    "filename": "paul_graham_corpus/essays/equity.txt"
+  },
+  {
+    "title": "An Alternative Theory of Unions",
+    "url": "https://www.paulgraham.com/unions.html",
+    "date": "2007-01-01",
+    "filename": "paul_graham_corpus/essays/unions.txt"
+  },
+  {
+    "title": "The Hacker's Guide to Investors",
+    "url": "https://www.paulgraham.com/guidetoinvestors.html",
+    "date": "2007-02-01",
+    "filename": "paul_graham_corpus/essays/guidetoinvestors.txt"
+  },
+  {
+    "title": "Two Kinds of Judgement",
+    "url": "https://www.paulgraham.com/judgement.html",
+    "date": "2020-02-01",
+    "filename": "paul_graham_corpus/essays/judgement.txt"
+  },
+  {
+    "title": "Microsoft is Dead",
+    "url": "https://www.paulgraham.com/microsoft.html",
+    "date": "2008-10-05",
+    "filename": "paul_graham_corpus/essays/microsoft.txt"
+  },
+  {
+    "title": "Why to Not Not Start a Startup",
+    "url": "https://www.paulgraham.com/notnot.html",
+    "date": "2009-08-28",
+    "filename": "paul_graham_corpus/essays/notnot.txt"
+  },
+  {
+    "title": "Is It Worth Being Wise?",
+    "url": "https://www.paulgraham.com/wisdom.html",
+    "date": "2008-08-01",
+    "filename": "paul_graham_corpus/essays/wisdom.txt"
+  },
+  {
+    "title": "Learning from Founders",
+    "url": "https://www.paulgraham.com/foundersatwork.html",
+    "date": "2007-01-01",
+    "filename": "paul_graham_corpus/essays/foundersatwork.txt"
+  },
+  {
+    "title": "How Art Can Be Good",
+    "url": "https://www.paulgraham.com/goodart.html",
+    "date": "2007-01-26",
+    "filename": "paul_graham_corpus/essays/goodart.txt"
+  },
+  {
+    "title": "The 18 Mistakes That Kill Startups",
+    "url": "https://www.paulgraham.com/startupmistakes.html",
+    "date": "2020-10-18",
+    "filename": "paul_graham_corpus/essays/startupmistakes.txt"
+  },
+  {
+    "title": "A Student's Guide to Startups",
+    "url": "https://www.paulgraham.com/mit.html",
+    "date": "2020-08-01",
+    "filename": "paul_graham_corpus/essays/mit.txt"
+  },
+  {
+    "title": "How to Present to Investors",
+    "url": "https://www.paulgraham.com/investors.html",
+    "date": "2007-01-30",
+    "filename": "paul_graham_corpus/essays/investors.txt"
+  },
+  {
+    "title": "Copy What You Like",
+    "url": "https://www.paulgraham.com/copy.html",
+    "date": "2006-01-01",
+    "filename": "paul_graham_corpus/essays/copy.txt"
+  },
+  {
+    "title": "The Island Test",
+    "url": "https://www.paulgraham.com/island.html",
+    "date": "2006-07-21",
+    "filename": "paul_graham_corpus/essays/island.txt"
+  },
+  {
+    "title": "The Power of the Marginal",
+    "url": "https://www.paulgraham.com/marginal.html",
+    "date": "2004-03-15",
+    "filename": "paul_graham_corpus/essays/marginal.txt"
+  },
+  {
+    "title": "Why Startups Condense in America",
+    "url": "https://www.paulgraham.com/america.html",
+    "date": "2007-02-04",
+    "filename": "paul_graham_corpus/essays/america.txt"
+  },
+  {
+    "title": "How to Be Silicon Valley",
+    "url": "https://www.paulgraham.com/siliconvalley.html",
+    "date": "2006-08-02",
+    "filename": "paul_graham_corpus/essays/siliconvalley.txt"
+  },
+  {
+    "title": "The Hardest Lessons for Startups to Learn",
+    "url": "https://www.paulgraham.com/startuplessons.html",
+    "date": "2007-01-30",
+    "filename": "paul_graham_corpus/essays/startuplessons.txt"
+  },
+  {
+    "title": "See Randomness",
+    "url": "https://www.paulgraham.com/randomness.html",
+    "date": "2006-01-01",
+    "filename": "paul_graham_corpus/essays/randomness.txt"
+  },
+  {
+    "title": "Are Software Patents Evil?",
+    "url": "https://www.paulgraham.com/softwarepatents.html",
+    "date": "2006-03-15",
+    "filename": "paul_graham_corpus/essays/softwarepatents.txt"
+  },
+  {
+    "title": "6,631,372",
+    "url": "https://www.paulgraham.com/6631327.html",
+    "date": "1998-01-01",
+    "filename": "paul_graham_corpus/essays/6631327.txt"
+  },
+  {
+    "title": "Why YC",
+    "url": "https://www.paulgraham.com/whyyc.html",
+    "date": "2006-01-01",
+    "filename": "paul_graham_corpus/essays/whyyc.txt"
+  },
+  {
+    "title": "How to Do What You Love",
+    "url": "https://www.paulgraham.com/love.html",
+    "date": "2006-01-31",
+    "filename": "paul_graham_corpus/essays/love.txt"
+  },
+  {
+    "title": "Good and Bad Procrastination",
+    "url": "https://www.paulgraham.com/procrastination.html",
+    "date": "2006-02-09",
+    "filename": "paul_graham_corpus/essays/procrastination.txt"
+  },
+  {
+    "title": "Web 2.0",
+    "url": "https://www.paulgraham.com/web20.html",
+    "date": "2005-09-30",
+    "filename": "paul_graham_corpus/essays/web20.txt"
+  },
+  {
+    "title": "How to Fund a Startup",
+    "url": "https://www.paulgraham.com/startupfunding.html",
+    "date": "2020-03-01",
+    "filename": "paul_graham_corpus/essays/startupfunding.txt"
+  },
+  {
+    "title": "The Venture Capital Squeeze",
+    "url": "https://www.paulgraham.com/vcsqueeze.html",
+    "date": "2007-02-05",
+    "filename": "paul_graham_corpus/essays/vcsqueeze.txt"
+  },
+  {
+    "title": "Ideas for Startups",
+    "url": "https://www.paulgraham.com/ideas.html",
+    "date": "2006-04-21",
+    "filename": "paul_graham_corpus/essays/ideas.txt"
+  },
+  {
+    "title": "What I Did this Summer",
+    "url": "https://www.paulgraham.com/sfp.html",
+    "date": "2006-01-12",
+    "filename": "paul_graham_corpus/essays/sfp.txt"
+  },
+  {
+    "title": "Inequality and Risk",
+    "url": "https://www.paulgraham.com/inequality.html",
+    "date": "2006-01-07",
+    "filename": "paul_graham_corpus/essays/inequality.txt"
+  },
+  {
+    "title": "After the Ladder",
+    "url": "https://www.paulgraham.com/ladder.html",
+    "date": "2006-01-11",
+    "filename": "paul_graham_corpus/essays/ladder.txt"
+  },
+  {
+    "title": "What Business Can Learn from Open Source",
+    "url": "https://www.paulgraham.com/opensource.html",
+    "date": "2008-12-01",
+    "filename": "paul_graham_corpus/essays/opensource.txt"
+  },
+  {
+    "title": "Hiring is Obsolete",
+    "url": "https://www.paulgraham.com/hiring.html",
+    "date": "2006-01-10",
+    "filename": "paul_graham_corpus/essays/hiring.txt"
+  },
+  {
+    "title": "The Submarine",
+    "url": "https://www.paulgraham.com/submarine.html",
+    "date": "2001-04-17",
+    "filename": "paul_graham_corpus/essays/submarine.txt"
+  },
+  {
+    "title": "Why Smart People Have Bad Ideas",
+    "url": "https://www.paulgraham.com/bronze.html",
+    "date": "2006-01-09",
+    "filename": "paul_graham_corpus/essays/bronze.txt"
+  },
+  {
+    "title": "Return of the Mac",
+    "url": "https://www.paulgraham.com/mac.html",
+    "date": "2005-01-01",
+    "filename": "paul_graham_corpus/essays/mac.txt"
+  },
+  {
+    "title": "Writing, Briefly",
+    "url": "https://www.paulgraham.com/writing44.html",
+    "date": "2007-10-16",
+    "filename": "paul_graham_corpus/essays/writing44.txt"
+  },
+  {
+    "title": "Undergraduation",
+    "url": "https://www.paulgraham.com/college.html",
+    "date": "2005-01-01",
+    "filename": "paul_graham_corpus/essays/college.txt"
+  },
+  {
+    "title": "A Unified Theory of VC Suckage",
+    "url": "https://www.paulgraham.com/venturecapital.html",
+    "date": "2007-02-14",
+    "filename": "paul_graham_corpus/essays/venturecapital.txt"
+  },
+  {
+    "title": "How to Start a Startup",
+    "url": "https://www.paulgraham.com/start.html",
+    "date": "2005-10-21",
+    "filename": "paul_graham_corpus/essays/start.txt"
+  },
+  {
+    "title": "What You'll Wish You'd Known",
+    "url": "https://www.paulgraham.com/hs.html",
+    "date": "2005-01-01",
+    "filename": "paul_graham_corpus/essays/hs.txt"
+  },
+  {
+    "title": "Made in USA",
+    "url": "https://www.paulgraham.com/usa.html",
+    "date": "2004-01-01",
+    "filename": "paul_graham_corpus/essays/usa.txt"
+  },
+  {
+    "title": "It's Charisma, Stupid",
+    "url": "https://www.paulgraham.com/charisma.html",
+    "date": "2007-02-12",
+    "filename": "paul_graham_corpus/essays/charisma.txt"
+  },
+  {
+    "title": "Bradley's Ghost",
+    "url": "https://www.paulgraham.com/polls.html",
+    "date": "2007-01-27",
+    "filename": "paul_graham_corpus/essays/polls.txt"
+  },
+  {
+    "title": "A Version 1.0",
+    "url": "https://www.paulgraham.com/laundry.html",
+    "date": "2004-01-01",
+    "filename": "paul_graham_corpus/essays/laundry.txt"
+  },
+  {
+    "title": "What the Bubble Got Right",
+    "url": "https://www.paulgraham.com/bubble.html",
+    "date": "2004-04-30",
+    "filename": "paul_graham_corpus/essays/bubble.txt"
+  },
+  {
+    "title": "The Age of the Essay",
+    "url": "https://www.paulgraham.com/essay.html",
+    "date": "1998-01-01",
+    "filename": "paul_graham_corpus/essays/essay.txt"
+  },
+  {
+    "title": "The Python Paradox",
+    "url": "https://www.paulgraham.com/pypar.html",
+    "date": "2014-12-01",
+    "filename": "paul_graham_corpus/essays/pypar.txt"
+  },
+  {
+    "title": "Great Hackers",
+    "url": "https://www.paulgraham.com/gh.html",
+    "date": "2004-09-01",
+    "filename": "paul_graham_corpus/essays/gh.txt"
+  },
+  {
+    "title": "Mind the Gap",
+    "url": "https://www.paulgraham.com/gap.html",
+    "date": "2002-03-01",
+    "filename": "paul_graham_corpus/essays/gap.txt"
+  },
+  {
+    "title": "How to Make Wealth",
+    "url": "https://www.paulgraham.com/wealth.html",
+    "date": "2006-01-26",
+    "filename": "paul_graham_corpus/essays/wealth.txt"
+  },
+  {
+    "title": "The Word \"Hacker\"",
+    "url": "https://www.paulgraham.com/gba.html",
+    "date": "2004-01-01",
+    "filename": "paul_graham_corpus/essays/gba.txt"
+  },
+  {
+    "title": "What You Can't Say",
+    "url": "https://www.paulgraham.com/say.html",
+    "date": "2004-01-01",
+    "filename": "paul_graham_corpus/essays/say.txt"
+  },
+  {
+    "title": "Filters that Fight Back",
+    "url": "https://www.paulgraham.com/ffb.html",
+    "date": "2003-11-16",
+    "filename": "paul_graham_corpus/essays/ffb.txt"
+  },
+  {
+    "title": "Hackers and Painters",
+    "url": "https://www.paulgraham.com/hp.html",
+    "date": "1996-01-01",
+    "filename": "paul_graham_corpus/essays/hp.txt"
+  },
+  {
+    "title": "If Lisp is So Great",
+    "url": "https://www.paulgraham.com/iflisp.html",
+    "date": "2003-01-01",
+    "filename": "paul_graham_corpus/essays/iflisp.txt"
+  },
+  {
+    "title": "The Hundred-Year Language",
+    "url": "https://www.paulgraham.com/hundred.html",
+    "date": "2003-01-01",
+    "filename": "paul_graham_corpus/essays/hundred.txt"
+  },
+  {
+    "title": "Why Nerds are Unpopular",
+    "url": "https://www.paulgraham.com/nerds.html",
+    "date": "2009-03-01",
+    "filename": "paul_graham_corpus/essays/nerds.txt"
+  },
+  {
+    "title": "Better Bayesian Filtering",
+    "url": "https://www.paulgraham.com/better.html",
+    "date": "2002-12-10",
+    "filename": "paul_graham_corpus/essays/better.txt"
+  },
+  {
+    "title": "Design and Research",
+    "url": "https://www.paulgraham.com/desres.html",
+    "date": "2002-01-01",
+    "filename": "paul_graham_corpus/essays/desres.txt"
+  },
+  {
+    "title": "A Plan for Spam",
+    "url": "https://www.paulgraham.com/spam.html",
+    "date": "2016-08-02",
+    "filename": "paul_graham_corpus/essays/spam.txt"
+  },
+  {
+    "title": "Revenge of the Nerds",
+    "url": "https://www.paulgraham.com/icad.html",
+    "date": "2001-12-14",
+    "filename": "paul_graham_corpus/essays/icad.txt"
+  },
+  {
+    "title": "Succinctness is Power",
+    "url": "https://www.paulgraham.com/power.html",
+    "date": "2002-01-01",
+    "filename": "paul_graham_corpus/essays/power.txt"
+  },
+  {
+    "title": "What Languages Fix",
+    "url": "https://www.paulgraham.com/fix.html",
+    "date": "2007-02-06",
+    "filename": "paul_graham_corpus/essays/fix.txt"
+  },
+  {
+    "title": "Taste for Makers",
+    "url": "https://www.paulgraham.com/taste.html",
+    "date": "1999-01-01",
+    "filename": "paul_graham_corpus/essays/taste.txt"
+  },
+  {
+    "title": "Why Arc Isn't Especially Object-Oriented",
+    "url": "https://www.paulgraham.com/noop.html",
+    "date": null,
+    "filename": "paul_graham_corpus/essays/noop.txt"
+  },
+  {
+    "title": "What Made Lisp Different",
+    "url": "https://www.paulgraham.com/diff.html",
+    "date": "2007-02-17",
+    "filename": "paul_graham_corpus/essays/diff.txt"
+  },
+  {
+    "title": "The Other Road Ahead",
+    "url": "https://www.paulgraham.com/road.html",
+    "date": "1995-01-01",
+    "filename": "paul_graham_corpus/essays/road.txt"
+  },
+  {
+    "title": "The Roots of Lisp",
+    "url": "https://www.paulgraham.com/rootsoflisp.html",
+    "date": "2007-02-02",
+    "filename": "paul_graham_corpus/essays/rootsoflisp.txt"
+  },
+  {
+    "title": "Five Questions about Language Design",
+    "url": "https://www.paulgraham.com/langdes.html",
+    "date": "2007-02-15",
+    "filename": "paul_graham_corpus/essays/langdes.txt"
+  },
+  {
+    "title": "Being Popular",
+    "url": "https://www.paulgraham.com/popular.html",
+    "date": "2001-01-01",
+    "filename": "paul_graham_corpus/essays/popular.txt"
+  },
+  {
+    "title": "Java's Cover",
+    "url": "https://www.paulgraham.com/javacover.html",
+    "date": "2007-02-11",
+    "filename": "paul_graham_corpus/essays/javacover.txt"
+  },
+  {
+    "title": "Beating the Averages",
+    "url": "https://www.paulgraham.com/avg.html",
+    "date": "1995-01-01",
+    "filename": "paul_graham_corpus/essays/avg.txt"
+  },
+  {
+    "title": "Lisp for Web-Based Applications",
+    "url": "https://www.paulgraham.com/lwba.html",
+    "date": "2001-01-01",
+    "filename": "paul_graham_corpus/essays/lwba.txt"
+  },
+  {
+    "title": "Programming Bottom-Up",
+    "url": "https://www.paulgraham.com/progbot.html",
+    "date": null,
+    "filename": "paul_graham_corpus/essays/progbot.txt"
+  },
+  {
+    "title": "This Year We Can End the Death Penalty in California",
+    "url": "https://www.paulgraham.com/prop62.html",
+    "date": "2016-01-01",
+    "filename": "paul_graham_corpus/essays/prop62.txt"
+  }
+]
